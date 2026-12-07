@@ -1,0 +1,51 @@
+:root {
+    /* Colores de fondo */
+    --background-color: #0C0D10;
+    --card-background: #1C2028;
+
+    /* Colores principales */
+    --primary-color: #7CBFF5;
+    --secondary-color: #50ADEB;
+
+    /* Colores de texto */
+    --text-primary: #F5F5F5;
+    --text-secondary: #B9BDC7;
+    --text-dark: #0C0D10;
+
+    /* Colores de bordes */
+    --border-color: #393D45;
+
+    /* Tipografía */
+    --font-family: 'DM Sans', sans-serif;
+
+    /* Tamaños de fuente */
+    --font-small: 14px;
+    --font-normal: 16px;
+    --font-medium: 20px;
+    --font-large: 32px;
+    --font-title: 48px;
+
+    /* Grosor de fuente */
+    --font-regular: 400;
+    --font-medium-weight: 500;
+    --font-bold: 700;
+
+    /* Espaciados */
+    --spacing-xs: 8px;
+    --spacing-sm: 16px;
+    --spacing-md: 24px;
+    --spacing-lg: 40px;
+    --spacing-xl: 80px;
+
+    /* Bordes redondeados */
+    --radius-small: 8px;
+    --radius-medium: 16px;
+    --radius-large: 24px;
+    --radius-circle: 50%;
+
+    /* Ancho máximo del contenido */
+    --max-width: 1200px;
+
+    /* Transiciones */
+    --transition: 0.3s ease;
+}
